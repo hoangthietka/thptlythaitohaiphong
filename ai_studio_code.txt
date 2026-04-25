@@ -1,0 +1,7 @@
+project-folder/
+├── index.html
+├── app.js
+├── package.json
+└── netlify/
+    └── functions/
+        └── chat.js
